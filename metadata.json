@@ -1,0 +1,7 @@
+{
+  "name": "E-ProcesVerbal Pro",
+  "description": "O platformă profesională pentru generarea, gestionarea și semnarea digitală a proceselor-verbale de predare-primire, optimizată pentru desktop și dispozitive mobile (iOS/Android).",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

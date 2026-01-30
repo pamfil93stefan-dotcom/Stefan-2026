@@ -1,0 +1,7 @@
+/*
+  Intentionally left minimal.
+
+  The app uses Tailwind via CDN in index.html.
+  This file exists so Vite/Vercel can resolve the referenced stylesheet
+  and complete the production build.
+*/
